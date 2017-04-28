@@ -1,4 +1,4 @@
-# QBank Lite Wiki
+# qbank-lite Wiki
 
 ## Introduction
 This wiki attempts to document how to configure, install, and use `qbank-lite`.
@@ -9,7 +9,7 @@ This wiki attempts to document how to configure, install, and use `qbank-lite`.
 This project has `lite` attached to it because it is also designed to run offline! It includes a built-in `wsgi` server that you can use to run the project, creating a local web-like environment. You can also use `qbank-lite` with a traditional web-server like Apache, on a server in the cloud.
 
 ## Contents
-1. qbank architecture.
+1. [qbank architecture](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/qbank-Architecture).
 2. How to run / develop / test qbank locally.
 3. Running qbank with Apache (i.e. in the cloud).
 4. Bundling qbank for offline deployments.
