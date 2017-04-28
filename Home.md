@@ -10,7 +10,7 @@ This project has `lite` attached to it because it is also designed to run offlin
 
 ## Contents
 1. [qbank architecture](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/qbank-Architecture).
-2. How to run / develop / test qbank locally.
+2. [How to run / test qbank locally](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Developing-qbank-locally).
 3. Running qbank with Apache (i.e. in the cloud).
 4. Bundling qbank for offline deployments.
 5. Configuring qbank.
