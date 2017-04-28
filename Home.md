@@ -13,7 +13,7 @@ This project has `lite` attached to it because it is also designed to run offlin
 2. [How to run / test qbank locally](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Developing-qbank-locally).
 3. [Running qbank with Apache (i.e. in the cloud)](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Configuring-qbank-with-Apache).
 4. [Bundling qbank](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank).
-5. Configuring qbank.
+5. [Configuring qbank](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Configuring-qbank).
 6. Understanding the data models.
 7. Understanding the RESTful API (including multi-language questions, saving userIds).
 8. Question types supported.
