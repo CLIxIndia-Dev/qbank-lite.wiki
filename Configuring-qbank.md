@@ -116,3 +116,19 @@ To configure `dlkit` to talk to either the filesystem (json files stored on file
 Note that even if the value is set to `False`, you can still use the `FILESYSTEM_ADAPTER_1`, because the adapter only handles where media files are stored, **not** where the data persists.
 
 By default, if this parameter is not present, `dlkit` will use MongoDB.
+
+# Caching
+To improve `dlkit` performance when heavy authorization or hierarchies are present, you can use `memcached` and cache some data. This is set with the following flag, in `JSON_1`:
+
+```
+        'useCachingForQualifierIds': {
+            'syntax': 'BOOLEAN',
+            'displayName': 'Flag to use memcached for authz qualifier_ids or not',
+            'description': 'Flag to use memcached for authz qualifier_ids or not',
+            'values': [
+                {'value': False, 'priority': 1}
+            ]
+        },
+```
+
+For deployments where `memcached` is not available, this should be set to `False`, otherwise `dlkit` will throw an exception.
