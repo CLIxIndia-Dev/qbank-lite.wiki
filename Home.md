@@ -1,7 +1,7 @@
 # qbank-lite Wiki
 
 ## Introduction
-This wiki attempts to document how to configure, install, and use `qbank-lite`.
+This wiki attempts to document how to configure, install, and use `qbank-lite` (also generically referred to as `qbank` in this wiki).
 
 ## Description of project
 `qbank-lite` is an assessment engine for the [CLIx](https://clix.tiss.edu) project. It supports several different question types, and works with an [assessment authoring tool and player](https://github.com/CLIxIndia-Dev/OpenAssessmentsClient). It exposes all the assessments, results, etc., RESTfully, so anyone can build additional tools or functionality to work with `qbank-lite`.
