@@ -49,6 +49,30 @@ Test dependencies are located in `test_requirements.txt` and can be installed wi
 pip install -r test_requirements.txt
 ```
 
+### Available Tests
+There are several test files that try to cover all use cases for `qbank` in the CLIx project.
+
+#### test_assessment.py
+Tests various generic aspects of the assessment api, including tests for non-CLIx question types.
+
+#### test_asset_accessibility.py
+Tests the various media accessibility traits, like `altText`, `mediaDescription`, `vttFile` and `transcript` files. On the authoring side, makes sure that can set, update, and remove each of those values. On the assessment-taking side, makes sure that each of those comes back in the requested language and in the right spot in the question markup.
+
+#### test_drag_and_drop.py
+Tests all aspects of authoring and taking drag-and-drop questions, including creation of `zones`, `droppables`, and `targets`. Also makes sure that the labels and names come back in the requested language.
+
+#### test_logging.py
+Tests the logging endpoints.
+
+#### test_qti.py
+Mostly tests that the upload of `qti` `v2.1` zip files works for the supported question types. Also makes sure the XML returns correctly.
+
+#### test_repository.py
+Tests the saving and creation of media assets, as well as the streaming.
+
+#### test_restful_items.py
+Tests the api for creating and updating the supported question types via REST (instead of `qti` zip files).
+
 ### Running Tests
 You can run all the tests via:
 
