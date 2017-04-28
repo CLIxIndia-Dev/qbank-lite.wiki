@@ -1,27 +1,25 @@
-# qbank Architecture
-
-## Introduction
+# Introduction
 `qbank` exposes the `dlkit` library RESTfully, so much of the logic rests in the `dlkit` library. You can
 find the `dlkit` source code [here](https://github.com/mitsei/dlkit).
 
-## App components
+# App components
 `qbank` is broken up into several sub-apps, which are in their own sub-folders:
 - Assessment
 - Logging
 - Repository
 
-### Assessment
+## Assessment
 This package includes the code for managing assessment / question authoring, student taking of assessments,
 and delivering results.
 
-### Logging
+## Logging
 This package includes the code for managing logs and log entries. It also includes a generic logging endpoint
 for apps or tools that do not refer to a specific `log` or assessment `bank`.
 
-### Repository
+## Repository
 This package includes the code for creating and managing media assets, their translations, accessibility data (like `alt-text` and transcript files), and license / copyright. It also provides streaming of media assets.
 
-## SSL certificates
+# SSL certificates
 Because some of the assessment types supported by `qbank` require access to the user's microphone, the
 site must be served over `https`. When running `qbank` locally for development, or when bundled for running offline, this means pointing `qbank` to your SSL certificates. The repository includes
 some self-signed certificates that you can use / replace, or you can also point the app to your own certs. If
