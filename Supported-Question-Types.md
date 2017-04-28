@@ -17,7 +17,7 @@ Standard text answer. Whatever the student types in is stored and evaluated as c
 ![Short text answer question](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/qbank-lite/imgs/short_answer.png)
 
 4. Numeric response (parameterized)
-Variables can be used to randomize a mathematical expression shown to the student. The response is a text entry that is evaluated against the expression unique to the student.
+Variables can be used to randomize a mathematical expression shown to the student. The response is a text entry that is evaluated against the expression unique to the student. Currently this is not supported in the authoring tool, but legacy questions still appear.
 
 ![Parameterized numeric response / mathematical question](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/qbank-lite/imgs/numeric_response.png)
 
