@@ -14,5 +14,5 @@ This project has `lite` attached to it because it is also designed to run offlin
 3. [Running qbank with Apache (i.e. in the cloud)](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Configuring-qbank-with-Apache).
 4. [Bundling qbank](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank).
 5. [Configuring qbank](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Configuring-qbank).
-6. Question types supported.
+6. [Supported question types](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Supported-Question-Types).
 7. How to add new features.
