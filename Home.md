@@ -15,4 +15,4 @@ This project has `lite` attached to it because it is also designed to run offlin
 4. [Bundling qbank](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank).
 5. [Configuring qbank](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Configuring-qbank).
 6. [Supported question types](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Supported-Question-Types).
-7. How to add new features.
+7. [How to add new features](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/How-to-add-new-features).
