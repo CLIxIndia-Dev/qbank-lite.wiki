@@ -1,7 +1,7 @@
 # Local development / testing
 
 ## Installing Dependencies
-Once you have your local environment set up (whether you use [Docker containers](https://hub.docker.com/_/python/) or [virtualenv](https://realpython.com/blog/python/python-virtual-environments-a-primer/)), you need to install the project requirements:
+Once you have your local environment set up (using either [Docker containers](https://hub.docker.com/_/python/) or [virtualenv](https://realpython.com/blog/python/python-virtual-environments-a-primer/) is recommended), you need to install the project requirements:
 
 ```
 pip install -r requirements.txt
