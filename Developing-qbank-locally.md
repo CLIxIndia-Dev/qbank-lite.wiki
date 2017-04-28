@@ -65,3 +65,7 @@ pytest tests/test_assessment.py::AnswerTypeTests::test_default_answer_genus_is_r
 ```
 
 You can also include the `-x` flag to stop the tests on the first failure.
+
+```
+pytest -x
+```
