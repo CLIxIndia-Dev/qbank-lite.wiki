@@ -91,3 +91,6 @@ You can also include the `-x` flag to stop the tests on the first failure.
 ```
 pytest -x
 ```
+
+# Versioning
+We try to follow [semver](https://semver.org/) when updating `qbank`. Please make sure you update the `version` value in [main.py](https://github.com/CLIxIndia-Dev/qbank-lite/blob/ce07471406ce04bb65bee173cb9016e01cb66673/main.py#L56), as well as make a tag and update [CHANGENOTES.md](https://github.com/CLIxIndia-Dev/qbank-lite/blob/ce07471406ce04bb65bee173cb9016e01cb66673/CHANGENOTES.md).
