@@ -18,3 +18,4 @@ This project has `lite` attached to it because it is also designed to run offlin
 7. [How to add new features](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/How-to-add-new-features).
 8. [Data bundles and converting](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Data-bundles-and-converting).
 9. [Copying field data](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Copying-field-data).
+10. [Analytics](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Analytics).
