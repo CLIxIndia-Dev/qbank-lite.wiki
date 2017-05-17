@@ -49,7 +49,7 @@ To bundle a Windows executable, for use with `unplatform`, you need to install t
 - [Virtualenv wrapper](https://github.com/davidmarble/virtualenvwrapper-win/).
   - Depends on `virtualenv`. Install that first.
 - [lxml](ww.lfd.uci.edu/~gohlke/pythonlibs/#lxml).
-  - Depends on `python`. Install that first.
+  - Depends on `python`, `virtualenv`, and `virtualenvwrapper`. Install those first.
   - You should do this inside of your virtual environment (see below for instructions on how to set that up and activate it).
   - You most likely need the `cp27` and `cp27m` 32-bit versions, i.e. lxml‑3.7.3‑cp27‑cp27m‑win32.whl.
   - Download the above wheel, and run `pip install lxml‑3.7.3‑cp27‑cp27m‑win32.whl`. More detailed discussion around this is [here](http://stackoverflow.com/questions/27885397/how-do-i-install-a-python-package-with-a-whl-file#27909082).
