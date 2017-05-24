@@ -19,3 +19,4 @@ This project has `lite` attached to it because it is also designed to run offlin
 8. [Data bundles and converting](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Data-bundles-and-converting).
 9. [Copying field data](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Copying-field-data).
 10. [Analytics](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Analytics).
+11. [Media files and configuration](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Streaming-media-files).
