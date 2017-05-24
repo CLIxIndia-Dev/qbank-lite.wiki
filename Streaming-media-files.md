@@ -15,6 +15,8 @@ However, this is actually saved to the server as:
 <img src="AssetContent:32d8e672-c566-d7e2-d4c7-70cceca4b46d" alt="asdf" /> 
 ```
 
+This means that the database **never** hardcodes a hostname or `src` URL for any media asset. Instead, it **only** ever contains a reference to an asset.
+
 By saving a reference to an `asset` in the datastore, `qbank` can control the hostname of the "viewable" URL via configuration, and the same dataset can be used across multiple hosts or even offline. Let's dig into that more.
 
 # Media file src manipulation
