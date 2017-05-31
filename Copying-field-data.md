@@ -10,6 +10,20 @@ Just do a `mongodump` and you'll have all the `qbank` data! Depending on your co
 - repository
 - resource
 
+## Specific collections
+In the field, student-responses is only saved in certain database collections -- the remainder is data used to serve the assessments, and does not change in the field. Student-related data is in:
+
+- assessment/AssessmentSection
+- assessment/AssessmentTaken
+- logging/Log
+- logging/LogEntry
+- repository/Asset
+- repository/Repository
+
+Also, any files uploaded as part of an assessment are put into the `webapps/CLIx/studentResponseFiles` directory (see below for more details).
+
+Make sure that all of the above data is saved by the field service provides and transported back to the central data store, for analytics and research purposes.
+
 # Filesystem storage
 The JSON data files will be located in the `webapps/` directory under the `qbank` installation (the path can be found by visiting `https://localhost:8080/datastore_path`). You'll want to copy the entire `webapps/CLIx/` directory (will include the student-uploaded files).
 
