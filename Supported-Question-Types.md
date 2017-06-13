@@ -47,7 +47,7 @@ Students arrange words from a word cloud to form a sentence.
 ![Arrange the words in order (from a word cloud)](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/qbank-lite/imgs/mw_sentence.png)
 
 10. Fill-in-the-blank
-Standard fill-in-the-blank type question. Currently the player and authoring tool only support one blank.
+Standard fill-in-the-blank type question. Currently the player and authoring tool only support one blank. Note that the blank symbol, `[ _ ]`, must be surrounded by spaces in order for `qbank` to correctly parse the question. Sending in text like: `Fill in the blank.[ _ ]` will not work. You must send in: `Fill in the blank. [ _ ]`.
 
 ![Drop the right word into the blank, to complete the sentence](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/qbank-lite/imgs/fill_in_the_blank.png)
 
