@@ -63,3 +63,4 @@ For all question types, the "question" text can appear in multiple languages. Th
 
 For many question types, additional fields can also appear in multiple languages. For example, the choices in Multiple Choice can appear in multiple languages, `alt-text` for images, labels in drag-and-drop, etc.
 
+Note that for any multi-language field, only a single entry of a given language can appear. For example, there can only be one `en` question text. Updating an `item` with a second `en` question text would replace the current one.
