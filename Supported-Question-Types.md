@@ -42,7 +42,7 @@ Used for practicing English, students can arrange the word cloud into different 
 ![Arrange the words in any order (from a word cloud), then practice reading the sentence out loud](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/qbank-lite/imgs/mw_sandbox.png)
 
 9. Movable Word -- Sentence
-Students arrange words from a word cloud to form a sentence.
+Students arrange words from a word cloud to form a sentence. You can also imagine doing this with equations / numbers / formula components.
 
 ![Arrange the words in order (from a word cloud)](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/qbank-lite/imgs/mw_sentence.png)
 
