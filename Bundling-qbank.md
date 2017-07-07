@@ -104,7 +104,7 @@ Installing setuptools, pip, wheel...done.
 (qbank-demo) C:\Users\you>
 ```
 
-To learn more about virtual environments, you can read more [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
+To learn more about virtual environments, you can read more [at python-guide.org](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 ## Activiting an existing virtual environment
 If you've already done the above steps and want to activate / use an existing virtual environment, at the command line you can type:
