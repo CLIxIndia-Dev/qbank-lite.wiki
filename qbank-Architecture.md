@@ -1,6 +1,6 @@
 # Introduction
-`qbank` exposes the `dlkit` library RESTfully, so much of the logic rests in the `dlkit` library. You can
-find the [dlkit source code](https://github.com/mitsei/dlkit).
+`qbank` exposes the `dlkit` library RESTfully, so much of the logic rests in the `dlkit` library. You may
+find the [dlkit source code](https://github.com/mitsei/dlkit) useful in understanding where different capabilities lie.
 
 # App components
 `qbank` is broken up into several sub-apps, which are in their own sub-folders:
