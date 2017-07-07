@@ -1,5 +1,5 @@
 # Taking assessments
-Taking assessments is handled by the player portion of [open assessments](https://github.com/CLIxIndia-Dev/OpenAssessmentsClient). Depending on how you configure that tool (via the file `client/html/layouts/partials/_head.html`), you can inject a student ID for every user. Typically we set a client-side cookie and [grab that value](https://github.com/CLIxIndia-Dev/OpenAssessmentsClient/blob/release/client/html/layouts/partials/_head.html#L20):
+Taking assessments is handled by the player portion of [open assessments](https://github.com/CLIxIndia-Dev/OpenAssessmentsClient). Depending on how you configure that tool (via the file `client/html/layouts/partials/_head.html`), you can inject a student ID for every user. Typically we set a client-side cookie and grab that value. You can follow [our code as an example](https://github.com/CLIxIndia-Dev/OpenAssessmentsClient/blob/release/client/html/layouts/partials/_head.html#L20):
 
 ```
 function getCookie(cname) {
@@ -37,7 +37,7 @@ You can grab results for an `AssessmentOffered` in bulk or by a specific usernam
 ## Results in bulk
 `GET /api/v1/assessment/banks/:bankId/assessmentsoffered/:offeredId/results`
 
-Example output is [here](https://gist.github.com/cjshawMIT/0908743edbb212a3c9f58b3a7f1d1183). You can see the actual question the student saw (including the order of their randomized choices), if they responded, their response if one exists, a timestamp of response, and the correct-ness of the response. The response shown in this view is the most recent one for each question.
+Example output is [provided in this gist](https://gist.github.com/cjshawMIT/0908743edbb212a3c9f58b3a7f1d1183). You can see the actual question the student saw (including the order of their randomized choices), if they responded, their response if one exists, a timestamp of response, and the correct-ness of the response. The response shown in this view is the most recent one for each question.
 
 You can also include an optional flag `additionalAttempts=true` to see a list of all previous attempts each student made, for each question.
 
