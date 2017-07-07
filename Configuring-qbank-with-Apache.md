@@ -8,7 +8,7 @@ Instead of using the code on the `master` branch, you can use the code on the `f
 2. [How the app gets initialized](https://github.com/CLIxIndia-Dev/qbank-lite/blob/feature/cs/ec2/main.py#L61).
 
 # Apache Config
-We basically follow the examples given in the `web.py` documentation, [here](http://webpy.org/cookbook/mod_wsgi-apache-ubuntu). The relevant parts of our config are below, for reference:
+We basically follow the examples given in the [web.py documentation](http://webpy.org/cookbook/mod_wsgi-apache-ubuntu). The relevant parts of our config are below, for reference:
 
 ```
 		WSGIScriptAlias / /var/www/webapps/qbank-lite/main.py/
