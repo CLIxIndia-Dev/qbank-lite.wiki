@@ -1,5 +1,7 @@
 When collecting data from the field, you'll want to grab the `qbank` assessment data as well as any student uploaded files.
 
+On Windows unplatform installations, there is a script provided in unplatform, called `DataExtractionScript.bat`. Just run that script and copy the resulting `zip` file. That script takes care of assessment data export as well as student uploaded files, and bundles both sets of data into a single `zip` file.
+
 # MongoDB
 For a gstudio / MongoDB installation, just do a `mongodump` and you'll have all the `qbank` data! Depending on your configuration, it will most likely be stored in the following databases
 
@@ -30,8 +32,6 @@ Make sure that all of the above data is saved by the field service provides and 
 
 # Filesystem storage
 For an unplatform installation, the JSON data files will be located in the `webapps/` directory under the `qbank` installation (the path can be found by visiting `https://localhost:8080/datastore_path`). You'll want to copy the entire `webapps/CLIx/` directory (will include the student-uploaded files).
-
-On Windows, there is also a script provided in unplatform, called `DataExtractionScript.bat`. Just run that script and copy the resulting `zip` file.
 
 # Student-uploaded files
 In either of the two above situations (gstudio or unplatform), you still need to copy the student-uploaded files, which are **not** stored in GridFS, but instead are stored on the filesystem. These files will be located in the `webapps/` directory under the `qbank` installation (the full path can be found by visiting `https://localhost:8080/datastore_path`). You'll want to copy the entire `webapps/CLIx/studentResponseFiles/` directory.
