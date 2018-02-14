@@ -68,7 +68,9 @@ For each result object there are a number of elements that will be of interest:
 * <other information specific to the genusType of the question.
 * additionalResponses: any other responses that the student submitted prior to the final one.  These response objects are modelled identically to the actual response.
 
-Now that we know how to see the data using the browser - we wrote a script that runs the exact same URL query we just looked at and saves the data to a CSV file for research analysis.
+Now that we know how to see the data using the browser - we wrote a script that runs the exact same URL query we just looked at and saves the data to a CSV file for research analysis. The script example is here:
+
+https://gist.github.com/birdland/16b4ef3d46cd994afe96b220bb6245d8
 
 ## Looking at Logs
 
