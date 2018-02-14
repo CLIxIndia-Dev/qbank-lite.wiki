@@ -32,22 +32,18 @@ For this example we are going to focus on a particular assessment offered:
 ```
 
 From this iframe code we know 2 things:
-* Assessment Bank = assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU
-* AssessmentOfferedId = assessment_offered_id=assessment.AssessmentOffered%3A5922756991d0d9751e30b297%40ODL.MIT.EDU
+* **Assessment Bank** = assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU
+* _**AssessmentOfferedId**_ = assessment_offered_id=assessment.AssessmentOffered%3A5922756991d0d9751e30b297%40ODL.MIT.EDU
 
 With this information we can construct a RESTful URL to retrieve all the student responses to this assessment offered:
 
 The pattern for assembling this RESTful query looks like this:
 
-```
-https://clix-data-staging.mit.edu/api/v1/assessment/banks/<AssessmentBankId>/assessmentsoffered/<AssessmentOfferedId>/results?additionalAttempts
-```
+https://clix-data-staging.mit.edu/api/v1/assessment/banks/<**AssessmentBankId**>/assessmentsoffered/<_**AssessmentOfferedId**_>/results?additionalAttempts
 
 And for our example, it looks like this:
 
-```
-https://clix-data-staging.mit.edu/api/v1/assessment/banks/assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU/assessmentsoffered/assessment.AssessmentOffered%3A5922756991d0d9751e30b297%40ODL.MIT.EDU/results?additionalAttempts
-```
+https://clix-data-staging.mit.edu/api/v1/assessment/banks/**assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU**/assessmentsoffered/_**assessment.AssessmentOffered%3A5922756991d0d9751e30b297%40ODL.MIT.EDU**_/results?additionalAttempts
 
 Note that the `additionalAttempts` argument is optional, but when present the returned JSON includes a list of all previous responses to the questions.
 
@@ -57,16 +53,16 @@ For each result object there are a number of elements that will be of interest:
 * actualStartTime: the time that the student launched the assessment.
 * completionTime: the datetime elements corresponding to when the student finished the whole assessment.  If the student never clicked the “finish” button this will not be recorded. A note about time - time is set and determined by the server’s date and time. **Note: times are in UTC time and will need to be converted**
 * sections: The assessment sections that the student took.  For CLIx all the student data will be in a single section.
-* questions: Some number of questions that were available in the assessment.  For CLIx the number of questions will always be the same for a particular assessment/assessmentoffered.
-* itemId: The id of the actual authored item/question.  This can be passed to another RESTful endpoint to get the details of this assessment Item.
-* isCorrect: Whether the students’ final response to this question was correct.
-* responded: Whether the student submitted a response to the question.
-* genusTypeId: An Id referencing the “type” of the question.  Depending on the genusType, the developer or researcher can expect various other information to be available particular that that type.
-* response: The final, “official” response to this question.
-* itemId: Different from the authored itemId above, this itemId is a reference to the actual question the student responded to.  This itemId will also match to the itemIds in assessment related LogEntries.
-* submissionTime:  The time this response was submitted.
-* <other information specific to the genusType of the question.
-* additionalResponses: any other responses that the student submitted prior to the final one.  These response objects are modelled identically to the actual response.
+  * questions: Some number of questions that were available in the assessment.  For CLIx the number of questions will always be the same for a particular assessment/assessmentoffered.
+    * itemId: The id of the actual authored item/question.  This can be passed to another RESTful endpoint to get the details of this assessment Item.
+    * isCorrect: Whether the students’ final response to this question was correct.
+    * responded: Whether the student submitted a response to the question.
+    * genusTypeId: An Id referencing the “type” of the question.  Depending on the genusType, the developer or researcher can expect various other information to be available particular that that type.
+    * response: The final, “official” response to this question.
+      * itemId: Different from the authored itemId above, this itemId is a reference to the actual question the student responded to.  This itemId will also match to the itemIds in assessment related LogEntries.
+      * submissionTime:  The time this response was submitted.
+      * <other information specific to the genusType of the question.
+    * additionalResponses: any other responses that the student submitted prior to the final one.  These response objects are modelled identically to the actual response.
 
 Now that we know how to see the data using the browser - we wrote a script that runs the exact same URL query we just looked at and saves the data to a CSV file for research analysis. The script example is here:
 
@@ -78,20 +74,16 @@ We can get all the LogEntries associated with our lesson, English Standard - Uni
 
 The pattern for assembling this RESTful query looks like this:
 
-```
-https://clix-data-staging.mit.edu/api/v1/logging/logs/<AssessmentBankId>/logentries
-```
+https://clix-data-staging.mit.edu/api/v1/logging/logs/<**AssessmentBankId**>/logentries
 
-```
-https://clix-data-staging.mit.edu/api/v1/logging/logs/assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU/logentries
-```
+https://clix-data-staging.mit.edu/api/v1/logging/logs/**assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU**/logentries
 
 These LogEntries results are a bit simpler than the assessment response results:
 * agentId: The id of the student.  The actual GStudio id is located between the %3A and %40 delimiters.
 * timestamp: The datetime that this LogEntry was entered.
 * text: The actual message of the LogEntry. This is a string representation of the dictionary map of the logged information, and may include:
-* action: Text representing the type of action that was logged
-* assessmentOfferedId: the id of the AssessmentOffered from which this entry was logged.
-* questionId: the id of the question from which this entry was logged.  This maps to the itemId found in the assessment results response.
-* Other information depending on the type of action that was logged
+  * action: Text representing the type of action that was logged
+  * assessmentOfferedId: the id of the AssessmentOffered from which this entry was logged.
+  * questionId: the id of the question from which this entry was logged.  This maps to the itemId found in the assessment results response.
+  * Other information depending on the type of action that was logged
  
