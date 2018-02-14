@@ -13,14 +13,8 @@ For this demo, we are going to directly access the QBank RESTful endpoints to cr
 * logging
 * repository
 
-Assessment database          |   Logging database  |   Repository database
-1.   	Assessment           | 1.   	Log        | 1.   	Asset
-2.   	AssessmentOffered    | 2.   	LogEntry   | 2.   	Repository
-3.   	AssessmentSection    |                     |
-4.   	AssessmentTaken      |                     |
-5.   	Bank                 |                     |
-6.   	Item                 |                     |
 
+![Table of qbank fields](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/qbank-lite/imgs/qbank_basics.png)
 
 What will I need?
 
