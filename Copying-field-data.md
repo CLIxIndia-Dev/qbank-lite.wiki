@@ -30,6 +30,31 @@ Make sure that all of the above data is saved by the field service provides and 
 
 **NOTE** If you expect that teachers in the field will be authoring new content, then you **MUST** save / export the entire MongoDB datastore (**not** just the student-specific collections listed above), so that you capture the new questions and assessments.
 
+## Merging multiple MongoDBs
+Once you have collected the data from multiple schools, you can merge all the data into a single MongoDB instance with `mongorestore`. If you collected the raw MongoDB data (i.e. `*.wt` files), then first you'll need to run `mongodump` on each of the data sets.
+
+### Converting raw MongoDB file into a database dump
+To convert from the raw WiredTiger `*.wt` files to a proper MongoDB database dump, you have to run `mongodump` against a running MongoDB instance. For example, if your `*.wt` files are located in a directory called `rj1`:
+
+```
+$ mongod --dbpath rj1 &
+$ mongodump -o rj1-dump
+```
+
+### Merging data dumps
+Once you have a set of `dump` directories, you can now restore then into a single database. For the first set, you'll use the `--drop` flag to clean out any existing data:
+
+```
+$ mongorestore --drop rj1-dump
+```
+
+For all subsequent directories, do **not** use the `--drop` flag, to preserve the previously merged data sets.
+
+```
+$ mongorestore rj2-dump
+```
+
+
 # Filesystem storage
 For an unplatform installation, the JSON data files will be located in the `webapps/` directory under the `qbank` installation (the path can be found by visiting `https://localhost:8080/datastore_path`). You'll want to copy the entire `webapps/CLIx/` directory (will include the student-uploaded files).
 
