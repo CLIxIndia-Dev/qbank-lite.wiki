@@ -87,7 +87,7 @@ Once you have a set of `dump` directories with `*.json` and `*.bson` files, you 
 $ mongorestore --drop rj1-dump
 ```
 
-For all subsequent directories, do **not** use the `--drop` flag, to preserve the previously merged data sets.
+For all subsequent directories, do **not** use the `--drop` flag, to preserve the previously merged data sets. Note that the question and assessments data are always duplicated, and will cause MongoDB to throw some warnings about duplicate IDs. You can ignore those, assuming that teachers in the field did not edit existing assessments or questions.
 
 ```
 $ mongorestore rj2-dump
