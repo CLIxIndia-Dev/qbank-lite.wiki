@@ -31,18 +31,57 @@ Make sure that all of the above data is saved by the field service provides and 
 **NOTE** If you expect that teachers in the field will be authoring new content, then you **MUST** save / export the entire MongoDB datastore (**not** just the student-specific collections listed above), so that you capture the new questions and assessments.
 
 ## Merging multiple MongoDBs
-Once you have collected the data from multiple schools, you can merge all the data into a single MongoDB instance with `mongorestore`. If you collected the raw MongoDB data (i.e. `*.wt` files), then first you'll need to run `mongodump` on each of the data sets.
+Once you have collected the data from multiple schools, you can merge all the data into a single MongoDB instance with `mongorestore`. If you collected the raw MongoDB data (i.e. `*.wt` files), then first you'll need to run `mongodump` on each of the data sets to get `*.json` and `*.bson` files.
 
 ### Converting raw MongoDB file into a database dump
 To convert from the raw WiredTiger `*.wt` files to a proper MongoDB database dump, you have to run `mongodump` against a running MongoDB instance. For example, if your `*.wt` files are located in a directory called `rj1`:
 
 ```
+$ ls rj1
+-rw-r--r--  1 user  staff         49 Mar 21  2017 WiredTiger
+-rw-r--r--  1 user  staff         21 Mar 21  2017 WiredTiger.lock
+-rw-r--r--  1 user  staff        933 Feb 13 13:11 WiredTiger.turtle
+-rw-r--r--  1 user  staff     188416 Feb 13 13:11 WiredTiger.wt
+-rw-r--r--  1 user  staff       4096 Feb 13 13:11 WiredTigerLAS.wt
+-rw-r--r--  1 user  staff  104857728 Dec  4 23:05 WiredTigerLog.0000000067
+-rw-r--r--  1 user  staff  104857728 Dec  4 22:44 WiredTigerPreplog.0000000001
+-rw-r--r--  1 user  staff  104857728 Dec  4 22:44 WiredTigerPreplog.0000000002
+-rw-r--r--  1 user  staff      36864 Feb 13 13:11 _mdb_catalog.wt
+-rw-r--r--  1 user  staff      77824 Feb 13 13:11 collection-0--1013810609953599019.wt
+-rw-r--r--  1 user  staff      36864 Feb 13 13:11 collection-0--1650450412842504590.wt
+-rw-r--r--  1 user  staff      61440 Feb 13 13:11 collection-0-1527613604414953189.wt
+etc...
+
 $ mongod --dbpath rj1 &
 $ mongodump -o rj1-dump
+$ ls rj1-dump
+drwxr-xr-x  16 user  staff  544 Feb 13 12:54 assessment
+drwxr-xr-x   6 user  staff  204 Feb 13 12:54 assessment_authoring
+drwxr-xr-x  20 user  staff  680 Feb 13 12:54 gstudio-mongodb
+drwxr-xr-x   4 user  staff  136 Feb 13 12:54 hierarchy
+drwxr-xr-x  10 user  staff  340 Feb 13 12:54 id
+drwxr-xr-x   6 user  staff  204 Feb 13 12:54 logging
+drwxr-xr-x   6 user  staff  204 Feb 13 12:54 relationship
+drwxr-xr-x   6 user  staff  204 Feb 13 12:54 repository
+drwxr-xr-x   6 user  staff  204 Feb 13 12:54 resource
+
+$ ls rj1-dump/assessment
+-rw-r--r--  1 user  staff    342301 Feb 13 12:54 Assessment.bson
+-rw-r--r--  1 user  staff        93 Feb 13 12:54 Assessment.metadata.json
+-rw-r--r--  1 user  staff   1712600 Feb 13 12:54 AssessmentOffered.bson
+-rw-r--r--  1 user  staff       100 Feb 13 12:54 AssessmentOffered.metadata.json
+-rw-r--r--  1 user  staff    917299 Feb 13 12:54 AssessmentSection.bson
+-rw-r--r--  1 user  staff       100 Feb 13 12:54 AssessmentSection.metadata.json
+-rw-r--r--  1 user  staff    109002 Feb 13 12:54 AssessmentTaken.bson
+-rw-r--r--  1 user  staff        98 Feb 13 12:54 AssessmentTaken.metadata.json
+-rw-r--r--  1 user  staff    353323 Feb 13 12:54 Bank.bson
+-rw-r--r--  1 user  staff        87 Feb 13 12:54 Bank.metadata.json
+-rw-r--r--  1 user  staff  13972948 Feb 13 12:54 Item.bson
+-rw-r--r--  1 user  staff        87 Feb 13 12:54 Item.metadata.json
 ```
 
 ### Merging data dumps
-Once you have a set of `dump` directories, you can now restore then into a single database. For the first set, you'll use the `--drop` flag to clean out any existing data:
+Once you have a set of `dump` directories with `*.json` and `*.bson` files, you can now restore then into a single database. For the first set, you'll use the `--drop` flag to clean out any existing data:
 
 ```
 $ mongorestore --drop rj1-dump
