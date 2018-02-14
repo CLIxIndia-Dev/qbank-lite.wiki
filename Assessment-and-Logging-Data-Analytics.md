@@ -39,11 +39,11 @@ With this information we can construct a RESTful URL to retrieve all the student
 
 The pattern for assembling this RESTful query looks like this:
 
-https://clix-data-staging.mit.edu/api/v1/assessment/banks/<**AssessmentBankId**>/assessmentsoffered/<_**AssessmentOfferedId**_>/results?additionalAttempts
+https://<span></span>clix-data-staging.mit.edu/api/v1/assessment/banks/<**AssessmentBankId**>/assessmentsoffered/<_**AssessmentOfferedId**_>/results?additionalAttempts
 
 And for our example, it looks like this:
 
-https://clix-data-staging.mit.edu/api/v1/assessment/banks/**assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU**/assessmentsoffered/_**assessment.AssessmentOffered%3A5922756991d0d9751e30b297%40ODL.MIT.EDU**_/results?additionalAttempts
+https://<span></span>clix-data-staging.mit.edu/api/v1/assessment/banks/**assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU**/assessmentsoffered/_**assessment.AssessmentOffered%3A5922756991d0d9751e30b297%40ODL.MIT.EDU**_/results?additionalAttempts
 
 Note that the `additionalAttempts` argument is optional, but when present the returned JSON includes a list of all previous responses to the questions.
 
@@ -74,9 +74,9 @@ We can get all the LogEntries associated with our lesson, English Standard - Uni
 
 The pattern for assembling this RESTful query looks like this:
 
-https://clix-data-staging.mit.edu/api/v1/logging/logs/<**AssessmentBankId**>/logentries
+https://<span></span>clix-data-staging.mit.edu/api/v1/logging/logs/<**AssessmentBankId**>/logentries
 
-https://clix-data-staging.mit.edu/api/v1/logging/logs/**assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU**/logentries
+https://<span></span>clix-data-staging.mit.edu/api/v1/logging/logs/**assessment.Bank%3A58bd900291d0d90b7c45de23%40ODL.MIT.EDU**/logentries
 
 These LogEntries results are a bit simpler than the assessment response results:
 * agentId: The id of the student.  The actual GStudio id is located between the %3A and %40 delimiters.
