@@ -4,7 +4,7 @@
 
 ## Analytics
 The GStudio dashboard already gathers basic student analytics about assessment questions. 
-For this demo, we are going to directly access the QBank RESTful endpoints to create other kinds of reports for research, in the same way the GStudio script does. The tech team already has the ability to develop such scripts, and the associated test_script can be used as an example.
+For this demo, we are going to directly access the QBank RESTful endpoints to create other kinds of reports for research, in the same way the GStudio script does. The tech team already has the ability to develop such scripts, and the associated [test_script.py](https://gist.github.com/birdland/16b4ef3d46cd994afe96b220bb6245d8) can be used as an example.
 
 
 ## QBank Basics
