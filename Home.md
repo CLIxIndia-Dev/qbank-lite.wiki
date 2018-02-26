@@ -20,3 +20,4 @@ This project has `lite` attached to it because it is also designed to run offlin
 9. [Copying field data](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Copying-field-data).
 10. [Analytics](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Analytics).
 11. [Media files and configuration](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Streaming-media-files).
+12. [Updating qbank](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Updating-qbank-versions).
