@@ -21,7 +21,7 @@ We basically follow the examples given in the [web.py documentation](http://webp
 		</Directory>
 ```
 
-If you decide to route `qbank` through a reverse proxy instead of it's own dedicated port, you will also have to update all the tool configurations that talk to `qbank`. This means:
+If you decide to route `qbank` through a reverse proxy instead of it's own dedicated port or use a port other than `8080`, you will also have to update all the tool configurations that talk to `qbank`. This means:
 
 * Open Assessments's `_head.html`.
 * Unplatform's `settings.py` for logging and assessment URLs.
