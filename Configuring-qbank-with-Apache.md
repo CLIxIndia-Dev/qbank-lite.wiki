@@ -21,5 +21,11 @@ We basically follow the examples given in the [web.py documentation](http://webp
 		</Directory>
 ```
 
+If you decide to route `qbank` through a reverse proxy instead of it's own dedicated port, you will also have to update all the tool configurations that talk to `qbank`. This means:
+
+* Open Assessments's `_head.html`.
+* Unplatform's `settings.py` for logging and assessment URLs.
+* Any embedded `iframes` in ePub content.
+
 # Other Web Servers
 You can try the [documentation](http://webpy.org/cookbook/) provided on the `web.py` site.
