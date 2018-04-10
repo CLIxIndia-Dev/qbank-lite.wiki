@@ -7,7 +7,30 @@ The GStudio dashboard already gathers basic student analytics about assessment q
 For this demo, we are going to directly access the QBank RESTful endpoints to create other kinds of reports for research, in the same way the GStudio script does. The tech team already has the ability to develop such scripts, and the associated [test_script.py](https://gist.github.com/birdland/16b4ef3d46cd994afe96b220bb6245d8) can be used as an example.
 
 ### Example of running the data script
-Here we include an example of how you would use the above `test_script.py`. You have to have Python 2.7 installed on your computer and open up a python shell. This assumes that you are in the directory where the script is located. All command line commands start with `$`, which does not need to be re-typed. You will also need to fill in the values of `bank_id` and `assessment_offered_id` with the values from your `iframe` code:
+Here we include an example of how you would use the above `test_script.py`. 
+
+Pre-requisites:
+
+* You have Python 2.7 installed on your computer.
+* The data you want accessed is loaded into a qbank instance available online or locally to your computer.
+
+First, you need to modify the script to point to the qbank instance where the data is stored. You do this by editing the `BASE_URL` variable value:
+
+https://gist.github.com/birdland/16b4ef3d46cd994afe96b220bb6245d8#file-test_script-py-L30
+
+```
+BASE_URL = 'https://clix-data-staging.mit.edu/api/v1/'
+```
+
+For example, you could change it to:
+
+```
+BASE_URL = 'https://clix-data.tiss.edu/api/v1/'
+```
+
+**Contact the tech team for the correct URL to use.**
+
+Once you have saved the script with the right qbank URL, open up a command line terminal and navigate to the directory where the script is located. All command line commands start with `$`, which does not need to be re-typed. You will also need to fill in the values of `bank_id` and `assessment_offered_id` with the values from your `iframe` code:
 
 ```
 $ ls
