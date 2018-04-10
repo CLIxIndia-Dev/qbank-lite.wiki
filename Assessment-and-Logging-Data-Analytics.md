@@ -49,7 +49,7 @@ log.csv    results.csv    test_script.py
 ```
 
 ### Getting Item Data
-You may also want to grab item data to make the `results.csv` more human-readable. An example script can be found here, as [test_item_script.py](https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab). We can walk through the major code differences and explain how they work. To run this script, you use the [exact same method](#example-of-running-the-data-script) as with the original script.
+You may also want to grab item data to make the `results.csv` more human-readable. An example script can be found here, as [test_item_script.py](https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab). We can walk through the major code differences and explain how they work. To run this script, you use the [python shell](#example-of-running-the-data-script), as with the original script.
 
 #### Updating the QBank URL
 I ran this against a local copy of qbank, where I had aggregated multiple sets of school data together. So I had to point the script to my local qbank URL:
