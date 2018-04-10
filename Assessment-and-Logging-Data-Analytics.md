@@ -12,7 +12,7 @@ Here we include an example of how you would use the above `test_script.py`.
 Pre-requisites:
 
 * You have Python 2.7 installed on your computer.
-* The data you want accessed is loaded into a qbank instance available online or locally to your computer.
+* The student data you want is loaded into a qbank instance available online or locally to your computer.
 
 First, you need to modify the script to point to the qbank instance where the data is stored. You do this by editing the `BASE_URL` variable value:
 
