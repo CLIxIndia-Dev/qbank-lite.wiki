@@ -51,8 +51,13 @@ log.csv    results.csv    test_script.py
 ### Getting Item Data
 You may also want to grab item data to make the `results.csv` more human-readable. An example script can be found here, as [test_item_script.py](https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab). We can walk through the major code differences and explain how they work. To run this script, you use the [exact same method](#example-of-running-the-data-script) as with the original script.
 
+#### Updating the QBank URL
+I ran this against a local copy of qbank, where I had aggregated multiple sets of school data together. So I had to point the script to my local qbank URL:
+
+https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L31
+
 #### Getting the Items
-First, we will also need to grab all of the actual items used in the assessment. This is done with another request to qbank:
+Then, we will also need to grab all of the actual items used in the assessment. This is done with another request to qbank:
 
 https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L43-L45
 https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L52
