@@ -36,6 +36,8 @@ https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_ite
 
 This data can then be passed on to other methods.
 
+https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L62
+
 #### Changing CSV Headers
 We also need to update the column headers for our CSV output file, to reflect the new data that is included:
 
