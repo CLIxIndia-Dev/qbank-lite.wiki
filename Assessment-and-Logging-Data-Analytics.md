@@ -6,6 +6,50 @@
 The GStudio dashboard already gathers basic student analytics about assessment questions. 
 For this demo, we are going to directly access the QBank RESTful endpoints to create other kinds of reports for research, in the same way the GStudio script does. The tech team already has the ability to develop such scripts, and the associated [test_script.py](https://gist.github.com/birdland/16b4ef3d46cd994afe96b220bb6245d8) can be used as an example.
 
+### Example of running the data script
+Here we include an example of how you would use the above `test_script.py`. You have to have Python 2.7 installed on your computer and open up a python shell. This assumes that you are in the directory where the script is located. All command line commands start with `$`, which does not need to be re-typed. You will also need to fill in the values of `bank_id` and `assessment_offered_id` with the values from your `iframe` code:
+
+```
+$ ls
+test_script.py
+$ python
+Python 2.7.10 (default, Feb  7 2017, 00:08:15)
+[GCC 4.2.1 Compatible Apple LLVM 8.0.0 (clang-800.0.34)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from test_script import make
+>>> bank_id = "assessment.Bank%3A58bd8cc691d0d90b7c45ddaf%40ODL.MIT.EDU"
+>>> assessment_offered_id = "assessment.AssessmentOffered%3A59a3edbb91d0d971736ee1dd%40ODL.MIT.EDU"
+>>> make(bank_id, assessment_offered_id)
+>>> exit()
+$ ls
+log.csv    results.csv    test_script.py
+```
+
+### Getting Item Data
+You may also want to grab item data to make the `results.csv` more human-readable. An example script can be found here, as [test_item_script.py](https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab). We can walk through the major code differences and explain how they work. To run this script, you use the [exact same method](example-of-running-the-data-script) as with the original script.
+
+#### Getting the Items
+First, we will also need to grab all of the actual items used in the assessment. This is done with another request to qbank:
+
+https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L43-L45
+https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L52
+
+This data can then be passed on to other methods.
+
+#### Changing CSV Headers
+We also need to update the column headers for our CSV output file, to reflect the new data that is included:
+
+https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L95-L97
+
+#### Helper Methods
+We introduce several helper methods that select an item from the list of all items, and also return just the question text, submission time(s), and choice text(s).
+
+https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L95-L97
+
+#### Writing the data to the rows
+We then modify the output script to use our new helper methods and write the actual question text / choice text to the CSV:
+
+https://gist.github.com/cjshawMIT/c6b2a409120663b899eccbc281bdd9ab#file-test_item_script-py-L179-L184
 
 ## QBank Basics
 3 important databases for looking at student actions 
