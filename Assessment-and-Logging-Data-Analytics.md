@@ -30,7 +30,7 @@ BASE_URL = 'https://clix-data.tiss.edu/api/v1/'
 
 **Contact the tech team for the correct URL to use.**
 
-Once you have saved the script with the right qbank URL, open up a command line terminal and navigate to the directory where the script is located. All command line commands start with `$`, which does not need to be re-typed. You will also need to fill in the values of `bank_id` and `assessment_offered_id` with the values from your `iframe` code:
+Once you have saved the script with the right qbank URL, open up a command line terminal and navigate to the directory where the script is located. All command line commands start with `$`, which does not need to be re-typed (**NOTE** that Windows commands will be slightly different to list directory contents -- you may need to use `dir` instead). You will also need to fill in the values of `bank_id` and `assessment_offered_id` with the values from your `iframe` code:
 
 ```
 $ ls
